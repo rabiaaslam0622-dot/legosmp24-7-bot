@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "Solarsmpbot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "legosmp.mcsh.gg",
+    "ip": "solarcraftsmp.mcsh.gg",
     "port": 25565,
     "version": "1.21.1"
   },
